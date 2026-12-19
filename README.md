@@ -1,19 +1,38 @@
-<img width="100%" src="./art/station.svg" alt="Asmit Rawat · Computer Science and Engineering, class of 2028 · Systems and developer tools">
+<p align="center">
+  <img src="assets/asmit/midnight.webp" alt="Asmit Rawat in a purple cat-eared hoodie, coding at a rainy midnight desk" width="100%">
+</p>
 
-I’m **Asmit**, a B.Tech computer science student. I build offline tools for Windows and write software that helps me understand what went wrong, from a broken README link to a surprisingly expensive CI run.
+<p align="center">
+  <img src="assets/readme-svg/synthwave.svg" alt="Hi, I'm Asmit. Welcome to my GitHub!" width="100%">
+</p>
 
-**On my workbench** · I’m designing a Rust downloader that can repair a damaged file one chunk at a time.
+<br>
 
-### Selected work
+<h1 align="center">
+  <a href="https://portfolio-website-tan-ten-14.vercel.app/">website</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Asmitrawat4078/Asmitrawat4078/blob/main/PROJECTS.md">projects</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Asmitrawat4078/Asmitrawat4078/blob/main/JOURNAL.md">journal</a>
+</h1>
 
-| Project | What you can try |
-| :--- | :--- |
-| **[Rust Toolkit](https://github.com/Asmitrawat4078/rust-toolkit)** | Check a README, turn an agent log into a [timeline](https://github.com/Asmitrawat4078/rust-toolkit/tree/main/tools/trace-lens), or explore sensor readings. [Windows test results ↗](https://github.com/Asmitrawat4078/rust-toolkit/blob/main/docs/windows-test-results.txt) |
-| **[Agent Cost Audit](https://github.com/Asmitrawat4078/agent-cost-audit)** | Find GitHub Actions settings that run an AI review on every push and see the estimated cost. |
-| **[APIx](https://github.com/Asmitrawat4078/apix-airfare-index)** | Explore how an airfare index for India changes with observation dates and route coverage. Research prototype built with FastAPI. |
-| **[Tournament Manager](https://github.com/Asmitrawat4078/Sports-Tournament-Management)** | Give the C scheduler an odd number of teams and see how it assigns byes across rounds. |
+<p align="center">
+  <img src="assets/asmit/star.webp" width="508" alt="Asmit celebrating a GitHub star">
+</p>
 
----
+<h2 align="center">🌌 A Year in Commits</h2>
 
-I’m also working on **Jarvis**, a local-first Windows assistant for notes and OCR.  
-[Portfolio source](https://github.com/Asmitrawat4078/portfolio-website) · [All repositories](https://github.com/Asmitrawat4078?tab=repositories)
+<p align="center">
+  <img src="assets/readme-svg/contrib-galaxy.svg" alt="My GitHub contributions over the past year as a spiral galaxy" width="100%">
+</p>
+
+<br>
+
+<div align="center">
+  <br>
+  <img src="assets/monkey-civilization.svg" alt="My GitHub-powered Monkey Civilization" width="100%">
+</div>
+
+<br>
+
+<p align="center"><sub>Illustrations of Asmit · Layout inspired by <a href="https://github.com/jihoo12">Jihoo</a> · Animated SVGs by <a href="https://github.com/jihoo12/github-readme-svg">github-readme-svg</a> &amp; <a href="https://github.com/jihoo12/monkeys">monkeys</a></sub></p>
