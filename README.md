@@ -32,7 +32,3 @@
   <br>
   <img src="assets/monkey-civilization.svg" alt="My GitHub-powered Monkey Civilization" width="100%">
 </div>
-
-<br>
-
-<p align="center"><sub>Illustrations of Asmit · Layout inspired by <a href="https://github.com/jihoo12">Jihoo</a> · Animated SVGs by <a href="https://github.com/jihoo12/github-readme-svg">github-readme-svg</a> &amp; <a href="https://github.com/jihoo12/monkeys">monkeys</a></sub></p>
