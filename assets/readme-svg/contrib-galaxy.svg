@@ -61,14 +61,14 @@
     <rect x="248.5" y="54" width="194.5" height="64" rx="10" class="cardbg"/>
     <rect x="248.5" y="54" width="3" height="64" rx="1.5" fill="#54aeff"/>
     <text x="264.5" y="74" class="label">Current streak</text>
-    <text x="264.5" y="98" class="value" text-anchor="start" opacity="0">0 days<animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1586" values="1;0"/></text><text x="264.5" y="98" class="value" text-anchor="start" opacity="0">1 days<animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1586" values="0;1"/></text>
+    <text x="264.5" y="98" class="value" text-anchor="start" opacity="0">0 days<animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1586" values="1;0"/></text><text x="264.5" y="98" class="value" text-anchor="start" opacity="0">1 day<animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1586" values="0;1"/></text>
     <text x="264.5" y="112" class="note">keep it going!</text>
   </g>
   <g class="card" style="animation-delay:0.34s">
     <rect x="457.0" y="54" width="194.5" height="64" rx="10" class="cardbg"/>
     <rect x="457.0" y="54" width="3" height="64" rx="1.5" fill="#54aeff"/>
     <text x="473.0" y="74" class="label">Longest streak</text>
-    <text x="473.0" y="98" class="value" text-anchor="start" opacity="0">0 days<animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1029" values="1;0"/></text><text x="473.0" y="98" class="value" text-anchor="start" opacity="0">1 days<animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1029;0.1671" values="0;1;0"/></text><text x="473.0" y="98" class="value" text-anchor="start" opacity="0">2 days<animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1671" values="0;1"/></text>
+    <text x="473.0" y="98" class="value" text-anchor="start" opacity="0">0 days<animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1029" values="1;0"/></text><text x="473.0" y="98" class="value" text-anchor="start" opacity="0">1 day<animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1029;0.1671" values="0;1;0"/></text><text x="473.0" y="98" class="value" text-anchor="start" opacity="0">2 days<animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1671" values="0;1"/></text>
     <text x="473.0" y="112" class="note">past year</text>
   </g>
   <g class="card" style="animation-delay:0.46s">
